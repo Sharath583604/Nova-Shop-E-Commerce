@@ -32,7 +32,7 @@ public class ItemsDAO {
 				item1.setCatid(res.getInt(4));
 				item1.setRatings(res.getInt(5));
 				item1.setQuantity(res.getInt(6));
-				item1.setImage("C:\\Users\\shara\\Downloads\\Project images\\"+res.getString(9));
+				item1.setImage("image/"+res.getString(9));
 				list.add(item1);
 			}
 		} catch (SQLException e) {

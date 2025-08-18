@@ -254,6 +254,7 @@ img {
   padding: 24px;
   transition: transform 0.2s ease;
   width: 100%;
+  
 }
 
 .card:hover {

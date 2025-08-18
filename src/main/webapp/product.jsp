@@ -67,7 +67,7 @@
 	<main class="section">
 		<div class="container">
 			<div class="breadcrumbs">
-				<a href="home.jsp">Home</a> <span>/</span> <a href="categories.jsp">Categories</a>
+				<a href="home.jsp">Home</a> <span>/</span> <a href="categories.jsp">categories</a>
 				<span>/</span> <span>${item.itemName }</span>
 			</div>
 			<div class="grid">

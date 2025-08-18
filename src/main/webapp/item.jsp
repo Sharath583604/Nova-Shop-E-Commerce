@@ -47,7 +47,7 @@
       <div class="grid">
       <c:forEach var="i" items="${item}">
         <div class="card col-3">
-          <div class="media" style="background-image: url('https://images.indianexpress.com/2019/12/759-9.jpg?w=414');"></div>
+          <div class="media" style="background-image: url('${i.image}');"></div>
           <div class="stack-2">
             <div class="between"><strong>${i.itemName }</strong><span class="price">₹ ${i.price }/-</span></div>
             <p class="muted">Non-slip</p>
