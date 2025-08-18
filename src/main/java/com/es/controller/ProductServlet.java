@@ -24,7 +24,8 @@ public class ProductServlet extends HttpServlet {
 	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 		int pid= Integer.parseInt(request.getParameter("productId"));
 		Item item =dao.getItemById(pid);
-		
+		System.out.println("item:"+item);
+		System.out.println(item.getImage());
 		if(item!=null) {
 			HttpSession hs=request.getSession();
 			hs.setAttribute("item", item);

@@ -76,11 +76,10 @@
     <div class="container between">
       <span class="muted">© 2025 NovaShop</span>
       <div class="inline muted">
-        <a href="admin/login.html">Admin</a>
         <span>•</span>
-        <a href="account.html">Account</a>
+        <a href="account.jsp">Account</a>
         <span>•</span>
-        <a href="cart.html">Cart</a>
+        <a href="cart.jsp">Cart</a>
       </div>
     </div>
   </footer>

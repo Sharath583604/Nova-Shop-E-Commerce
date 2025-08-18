@@ -1,5 +1,5 @@
 package com.es.dto;
-
+import java.util.Base64;
 public class Item {
 	private int id;
 	private String itemName;
@@ -7,6 +7,24 @@ public class Item {
 	private int quantity;
 	private int ratings;
 	private int catid;
+	private String image;
+
+
+
+
+	@Override
+	public String toString() {
+		return "Item [id=" + id + ", itemName=" + itemName + ", price=" + price + ", quantity=" + quantity
+				+ ", ratings=" + ratings + ", catid=" + catid + ", image=" + image + "]";
+	}
+
+	public String getImage() {
+		return image;
+	}
+
+	public void setImage(String image) {
+		this.image = image;
+	}
 
 	public int getId() {
 		return id;

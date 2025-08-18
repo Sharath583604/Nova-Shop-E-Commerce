@@ -37,9 +37,9 @@
           <span class="user-name">${user.name }</span>
           <span class="user-email">${user.email }</span>
         </div>
-        <%User ur=(User)session.getAttribute("user"); %>
-       <% String str1=ur.getName() ;%>
-         <% char[] arr=str1.toCharArray(); %>
+        <%User ur=(User)session.getAttribute("user"); 
+        String str1=ur.getName() ;
+         char[] arr=str1.toCharArray(); %>
         <div class="user-avatar"><%=arr[0] %></div>
       </div>
     </div>
@@ -79,19 +79,19 @@
           <a class="btn" href="categories.html">View all</a>
         </div>
         <div class="grid">
-        <a class="card col-3" href="category-tech.html">
+        <a class="card col-3" href="category?catid=${3}">
           <div class="media" style="background-image: url('https://images.indianexpress.com/2019/12/759-9.jpg?w=414');"></div>
           <div class="between"><strong>Tech</strong><span class="muted">120 items</span></div>
         </a>
-        <a class="card col-3" href="category-fashion.html">
+        <a class="card col-3" href="category?catid=${4}">
           <div class="media" style="background-image: url('https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&h=200&fit=crop');"></div>
           <div class="between"><strong>Fashion</strong><span class="muted">98 items</span></div>
         </a>
-        <a class="card col-3" href="category-beauty.html">
+        <a class="card col-3" href="category?catid=${2}">
           <div class="media" style="background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=200&fit=crop');"></div>
           <div class="between"><strong>Beauty</strong><span class="muted">54 items</span></div>
         </a>
-        <a class="card col-3" href="category-sports.html">
+        <a class="card col-3" href="category?catid=${1}">
           <div class="media" style="background-image: url('https://2.imimg.com/data2/DR/CR/MY-3998144/sports-products-500x500.jpg');"></div>
           <div class="between"><strong>Sports</strong><span class="muted">33 items</span></div>
         </a>

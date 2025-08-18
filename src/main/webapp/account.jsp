@@ -16,12 +16,12 @@
 <body>
   <header class="header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">NovaShop</a>
+      <a class="brand" href="home.jsp">NovaShop</a>
       <nav class="nav" aria-label="Primary">
         <a href="home.jsp">Home</a>
         <a href="categories.jsp">Categories</a>
         <a class="active" href="account.jsp">Account</a>
-        <a href="cart.html">Cart</a>
+        <a href="cart.jsp">Cart</a>
       </nav>
       <!-- Logged in state -->
       <div class="user-menu nav-logged-in">

@@ -15,12 +15,12 @@
 <body>
   <header class="header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">NovaShop</a>
+      <a class="brand" href="home.jsp">NovaShop</a>
       <nav class="nav" aria-label="Primary">
         <a href="home.jsp">Home</a>
         <a class="active" href="categories.jsp">Categories</a>
         <a href="account.jsp">Account</a>
-        <a href="cart.html">Cart</a>
+        <a href="cart.jsp">Cart</a>
       </nav>
  
     </div>
@@ -53,7 +53,7 @@
             <p class="muted">Non-slip</p>
             <div class="inline">
               <a class="btn" href="product?productId=${i.id }">View</a>
-              <a class="btn ghost" href="cart.html">Add to cart</a>
+              <a class="btn ghost" href="cart?productId=${i.id }">Add to cart</a>
             </div>
           </div>
         </div>
@@ -66,11 +66,11 @@
     <div class="container between">
       <span class="muted">© 2025 NovaShop</span>
       <div class="inline muted">
-        <a href="admin/index.html">Admin</a>
+       
         <span>•</span>
-        <a href="account.html">Account</a>
+        <a href="account.jsp">Account</a>
         <span>•</span>
-        <a href="cart.html">Cart</a>
+        <a href="cart.jsp">Cart</a>
       </div>
     </div>
   </footer>

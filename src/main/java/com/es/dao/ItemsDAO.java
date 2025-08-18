@@ -1,5 +1,8 @@
 package com.es.dao;
 
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+import java.io.IOException;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -29,6 +32,7 @@ public class ItemsDAO {
 				item1.setCatid(res.getInt(4));
 				item1.setRatings(res.getInt(5));
 				item1.setQuantity(res.getInt(6));
+				item1.setImage("C:\\Users\\shara\\Downloads\\Project images\\"+res.getString(9));
 				list.add(item1);
 			}
 		} catch (SQLException e) {
@@ -38,7 +42,7 @@ public class ItemsDAO {
 		return list;
 	}
 	
-	public Item getItemById(int pid) {
+	public Item getItemById(int pid) throws FileNotFoundException, IOException {
 		Item item =null; 
 		try {
 			String sql = "select * from shoppinglist where id=?";
@@ -54,6 +58,7 @@ public class ItemsDAO {
 				item1.setCatid(res.getInt(4));
 				item1.setRatings(res.getInt(5));
 				item1.setQuantity(res.getInt(6));
+				item1.setImage("image/"+res.getString(9));
 				item=item1;
 			}
 		} catch (SQLException e) {
